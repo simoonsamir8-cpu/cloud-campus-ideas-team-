@@ -27,9 +27,4 @@ We also learned to avoid vague commit messages and to keep each branch limited t
 We also learned that reviewing a teammate's pull request is part of the work, not an optional step.
 The project was small, but the workflow is the same one real teams use every day
 
-## Idea
-- One shared page per course, in the cloud, that holds all of the course's important dates.
-- Course representatives update the page whenever a deadline or exam date changes.
-- Every change is saved in a history, so students can see what moved and when.
-- Students check one page instead of searching several WhatsApp groups.
-- Everyone in the course sees the same, current information
+
