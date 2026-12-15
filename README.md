@@ -1,6 +1,16 @@
 # cloud-campus-ideas-team-
+## Problem
+Deadlines and exam dates are scattered across WhatsApp groups, the college portal and email. Students miss submissions, or hear about a date change too late
+
+## Target Users
+- Students
+- Course representatives
+- Instructors who want to publish dates
 ## Idea
-One shared cloud page per course where the latest deadline and date live, with a visible history of changes, so students always see the current version.
+- One shared cloud page per course, instead of separate groups for each course.
+- Each course representative updates the deadlines and exam dates for their own course.
+- Every change is saved, so students can see the latest version and its history.
+- Students open one place instead of searching five WhatsApp groups.
 
 ## Benefits
 - Fewer missed submissions.
