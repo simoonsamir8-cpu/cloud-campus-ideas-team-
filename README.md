@@ -14,3 +14,5 @@ The hardest part was the branch and pull request workflow: understanding that ch
 We learned that one commit should record one clear change, and that a good PR description says what changed and which Issue it closes.
 We also learned to avoid vague commit messages and to keep each branch limited to one task.
 
+We also learned that reviewing a teammate's pull request is part of the work, not an optional step.
+The project was small, but the workflow is the same one real teams use every day
