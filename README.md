@@ -6,3 +6,11 @@ One shared cloud page per course where the latest deadline and date live, with a
 - Fewer missed submissions.
 - One trusted source instead of five WhatsApp groups.
 - Course reps update once instead of answering the same question repeatedly.
+
+ ## Team Reflection
+
+The easiest part was creating the repository and writing the README, because it only needed clear, short writing.
+The hardest part was the branch and pull request workflow: understanding that changes must be proposed and reviewed before they reach main.
+We learned that one commit should record one clear change, and that a good PR description says what changed and which Issue it closes.
+We also learned to avoid vague commit messages and to keep each branch limited to one task.
+
