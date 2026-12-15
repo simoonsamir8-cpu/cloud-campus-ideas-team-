@@ -1,4 +1,12 @@
 # cloud-campus-ideas-team-
+## Problem
+Deadlines and exam dates are scattered across WhatsApp groups, the college portal and email. Students miss submissions, or hear about a date change too late
+
+## Target Users
+- Students
+- Course representatives
+- Instructors who want to publish dates
+- 
 ## Idea
 One shared cloud page per course where the latest deadline and date live, with a visible history of changes, so students always see the current version.
 
